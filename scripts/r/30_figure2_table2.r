@@ -128,7 +128,7 @@ write.csv(table2, file.path(P$root, "tables", "table2_hmg_fit.csv"),
           row.names = FALSE)
 
 ## ---- Figure 2 -------------------------------------------------------
-plot_fig2 <- function(dev_open) {
+plot_figure2 <- function(dev_open) {
   dev_open()
   par(mfrow = c(3,4), mar = c(0.1,0.1,0.1,0.1), oma = c(7.9,3.1,3.1,3.1))
   for (iclu in seq_along(clusters)) {
@@ -177,6 +177,6 @@ plot_fig2 <- function(dev_open) {
   dev.off()
 }
 
-plot_fig2(function() pdf(file.path(P$fig, "Figure2.pdf"), width=7, height=7))
-plot_fig2(function() png(file.path(P$fig, "Figure2.png"), width=7, height=7, units="in", res=150))
+plot_figure2(function() pdf(file.path(P$fig, "Figure2.pdf"), width=7, height=7))
+plot_figure2(function() png(file.path(P$fig, "Figure2.png"), width=7, height=7, units="in", res=150))
 cat("Figure2 written to figures/.\n")

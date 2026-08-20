@@ -1,5 +1,5 @@
 """
-fig2_table2.py
+figure2_table2.py
 Figure 2 (main paper): gas-only HMG acceleration profiles for the twelve
 X-COP clusters, plus Table 2 (fitted r_nei, chi^2, p-value, significance).
 Reads the Einasto mass profiles (Eckert et al. 2022), fits r_nei per

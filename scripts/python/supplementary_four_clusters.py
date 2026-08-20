@@ -1,5 +1,5 @@
 """
-fig0_four_clusters.py
+supplementary_four_clusters.py
 Supplementary four-cluster figures: acceleration profiles for four
 clusters/groups (NGC-533, NGC-5044, Abell-2717, Abell-2029) from the
 Angus et al. (2008) mass profiles (data/four_clusters.txt), comparing the

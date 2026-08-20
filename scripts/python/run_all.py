@@ -7,7 +7,7 @@ import runpy
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-for script in ["fig0_four_clusters.py", "fig1_complete.py", "fig2_table2.py"]:
+for script in ["supplementary_four_clusters.py", "figure1_complete.py", "figure2_table2.py"]:
     print(f"\n===== running {script} =====")
     runpy.run_path(os.path.join(HERE, script), run_name="__main__")
 print("\n== DONE. Outputs (*_python.*) in figures/. ==")

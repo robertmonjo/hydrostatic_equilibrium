@@ -50,7 +50,7 @@ for (iclu in seq_along(clusters)) {
 }
 
 ## ---- Figure 1 -------------------------------------------------------
-plot_fig1 <- function(dev_open) {
+plot_figure1 <- function(dev_open) {
   dev_open()
   par(mfrow = c(3,2), mar = c(0.1,0.1,0.1,0.1), oma = c(3.1,3.2,3.1,3.2))
   for (iclu in seq_along(clusters)) {
@@ -105,8 +105,8 @@ plot_fig1 <- function(dev_open) {
   dev.off()
 }
 
-plot_fig1(function() pdf(file.path(P$fig, "Figure1.pdf"), width=7, height=7))
-plot_fig1(function() png(file.path(P$fig, "Figure1.png"), width=7, height=7, units="in", res=150))
+plot_figure1(function() pdf(file.path(P$fig, "Figure1.pdf"), width=7, height=7))
+plot_figure1(function() png(file.path(P$fig, "Figure1.png"), width=7, height=7, units="in", res=150))
 
 cat("\n==== Figure 1 fitted r_nei (5 complete clusters) ====\n")
 print(data.frame(Cluster=clusters, r_nei=R22_best,

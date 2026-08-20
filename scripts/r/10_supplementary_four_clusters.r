@@ -1,5 +1,5 @@
 # =====================================================================
-# 10_figure0_four_clusters.r
+# 10_supplementary_four_clusters.r
 # Supplementary four-cluster figures: acceleration profiles for four
 # clusters/groups (NGC-533, NGC-5044, Abell-2717, Abell-2029) using the
 # mass profiles from Angus et al. (2008), file data/four_clusters.txt.
@@ -80,7 +80,7 @@ g0  <- hmg_gamma0(q0)
 a_pred0 <- sqrt(acc_newton^2 + 2*acc_newton*((c0/T0)/g0))
 acc_stars[86] <- NA           # cosmetic mask of a single outlier point (A2029 outermost)
 
-## ---- Plot helper (shared by Fig0 and Fig0b) -------------------------
+## ---- Plot helper (shared by both supplementary panels) -------------------------
 draw_panels <- function(gas_col, star_col, newt_col, newt_lty,
                         model_col, band_thn, band_thk, band_lwd) {
   xlim2 <- c(250,300,800,1000)
@@ -118,7 +118,7 @@ draw_panels <- function(gas_col, star_col, newt_col, newt_lty,
 }
 
 ## ---- Supplementary figure (default colour scheme) -------------------
-draw_fig0 <- function(dev_open) {
+draw_supp <- function(dev_open) {
   dev_open()
   draw_panels(gas_col="indianred", star_col="cyan3", newt_col="blue2", newt_lty=2,
               model_col="darkviolet", band_thn="green3", band_thk="green3",
@@ -137,7 +137,7 @@ draw_fig0 <- function(dev_open) {
 }
 
 ## ---- Supplementary figure (alternate colour scheme, scheme b) -------
-draw_fig0b <- function(dev_open) {
+draw_supp_b <- function(dev_open) {
   dev_open()
   draw_panels(gas_col="yellow3", star_col="cyan3", newt_col="darkred", newt_lty=2,
               model_col="indianred",
@@ -157,8 +157,8 @@ draw_fig0b <- function(dev_open) {
   dev.off()
 }
 
-draw_fig0(function()  pdf(file.path(P$fig,"supplementary_fig_angus_four_clusters.pdf"),  width=7, height=7))
-draw_fig0(function()  png(file.path(P$fig,"supplementary_fig_angus_four_clusters.png"),  width=7, height=7, units="in", res=150))
-draw_fig0b(function() pdf(file.path(P$fig,"supplementary_fig_angus_four_clusters_scheme_b.pdf"), width=7, height=7))
-draw_fig0b(function() png(file.path(P$fig,"supplementary_fig_angus_four_clusters_scheme_b.png"), width=7, height=7, units="in", res=150))
+draw_supp(function()  pdf(file.path(P$fig,"supplementary_fig_angus_four_clusters.pdf"),  width=7, height=7))
+draw_supp(function()  png(file.path(P$fig,"supplementary_fig_angus_four_clusters.png"),  width=7, height=7, units="in", res=150))
+draw_supp_b(function() pdf(file.path(P$fig,"supplementary_fig_angus_four_clusters_scheme_b.pdf"), width=7, height=7))
+draw_supp_b(function() png(file.path(P$fig,"supplementary_fig_angus_four_clusters_scheme_b.png"), width=7, height=7, units="in", res=150))
 cat("Supplementary four-cluster figures written to figures/.\n")

@@ -1,5 +1,5 @@
 """
-fig1_complete.py
+figure1_complete.py
 Figure 1 (main paper): acceleration profiles for the five X-COP clusters
 with complete stellar-mass information (A1795, A2029, A2142, A2319, A644).
 Reads the Eckert et al. (2022) baryonic-mass and gbar/gobs FITS tables,

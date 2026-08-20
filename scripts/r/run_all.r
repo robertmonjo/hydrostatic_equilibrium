@@ -11,7 +11,7 @@ sdir <- tryCatch({
   if (length(fa)) dirname(normalizePath(sub("--file=", "", fa[1]))) else getwd()
 }, error = function(e) getwd())
 message("== Supplementary four-cluster figures (Angus 2008) ==")
-source(file.path(sdir, "10_figure0_four_clusters.r"))
+source(file.path(sdir, "10_supplementary_four_clusters.r"))
 message("== Figure 1 (five complete X-COP clusters) ==")
 source(file.path(sdir, "20_figure1_complete.r"))
 message("== Figure 2 + Table 2 (twelve X-COP clusters) ==")
